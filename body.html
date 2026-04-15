@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Body Stats</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">FitLife</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <h2 class="section-title">BMI Calculator</h2>
+
+    <input type="number" id="height" placeholder="Height (cm)">
+    <input type="number" id="weight" placeholder="Weight (kg)">
+    <button onclick="calculateBMI()">Calculate</button>
+
+    <div class="summary-box">
+        <p>Your BMI: <span id="bmiResult">-</span></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

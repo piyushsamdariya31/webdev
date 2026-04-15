@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shop Supplements</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">FitLife</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="workout.html">Track Workout</a></li>
+        <li><a href="meals.html">Track Meals</a></li>
+        <li><a href="history.html">Workout History</a></li>
+        <li><a href="cart.html">Cart</a></li>
+    </ul>
+</nav>
+
+<h2 class="section-title">Fitness Supplements</h2>
+
+<div class="cards">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2">
+        <div class="card-content">
+            <h3>Protein Powder</h3>
+            <p>High quality whey protein.</p>
+            <p><strong>₹2500</strong></p>
+            <button onclick="addToCart('Protein Powder',2500)">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1615486368353-3f3a8a3c2c6e">
+        <div class="card-content">
+            <h3>Creatine</h3>
+            <p>Improve strength and performance.</p>
+            <p><strong>₹1800</strong></p>
+            <button onclick="addToCart('Creatine',1800)">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1582719478185-9fda7d3a2b8a">
+        <div class="card-content">
+            <h3>Multivitamins</h3>
+            <p>Daily essential nutrients.</p>
+            <p><strong>₹1200</strong></p>
+            <button onclick="addToCart('Multivitamins',1200)">Add to Cart</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

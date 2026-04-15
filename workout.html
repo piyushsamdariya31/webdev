@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Workout Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="logo">FitLife</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="workout.html">Workout</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="goals.html">Goals</a></li>
+<li><a href="body.html">Body Stats</a></li>
+<li><a href="plans.html">Plans</a></li>
+<li><a href="meals.html">Meals</a></li>
+<li><a href="shop.html">Shop</a></li>
+<li><a href="cart.html">Cart</a></li>
+</ul>
+
+</nav>
+
+<div class="container">
+
+<h2 class="section-title">Workout Tracker</h2>
+
+<div class="workout-card">
+
+<div class="workout-row">
+
+<div class="input-group">
+<label>Exercise</label>
+<input type="text" id="exercise" placeholder="Bench Press">
+</div>
+
+<div class="input-group">
+<label>Muscle</label>
+<select id="muscle">
+<option value="Chest">Chest</option>
+<option value="Back">Back</option>
+<option value="Legs">Legs</option>
+<option value="Shoulders">Shoulders</option>
+<option value="Arms">Arms</option>
+<option value="Core">Core</option>
+</select>
+</div>
+
+<div class="input-group">
+<label>Date</label>
+<input type="date" id="workoutDate">
+</div>
+
+</div>
+
+<div class="workout-row">
+
+<div class="input-group">
+<label>Sets</label>
+<input type="number" id="sets">
+</div>
+
+<div class="input-group">
+<label>Reps</label>
+<input type="number" id="reps">
+</div>
+
+<div class="input-group">
+<label>Duration (mins)</label>
+<input type="number" id="duration">
+</div>
+
+<div class="input-group">
+<label>Intensity</label>
+<select id="intensity">
+<option value="Low">Low</option>
+<option value="Medium">Medium</option>
+<option value="High">High</option>
+</select>
+</div>
+
+</div>
+
+<div class="workout-action">
+<button onclick="saveWorkout()">Log Workout</button>
+</div>
+
+</div>
+
+
+<h2 class="section-title">Weekly Summary</h2>
+
+<div class="summary-box">
+
+<p>Total Workouts: <span id="totalWorkouts">0</span></p>
+
+<p>Total Minutes: <span id="totalMinutes">0</span></p>
+
+<p>Total Calories Burned: <span id="totalCaloriesBurned">0</span></p>
+
+</div>
+
+<div class="divider"></div>
+
+<h2 class="section-title">Recent Workouts</h2>
+
+<ul id="workoutList" class="weekly-list"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

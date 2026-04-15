@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Workout Plans</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">FitLife</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <h2 class="section-title">Workout Plan Generator</h2>
+
+    <select id="level">
+        <option value="Beginner">Beginner</option>
+        <option value="Intermediate">Intermediate</option>
+        <option value="Advanced">Advanced</option>
+    </select>
+
+    <button onclick="generatePlan()">Generate Plan</button>
+
+    <ul id="planList" class="weekly-list"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fitness Goals</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="logo">FitLife</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="workout.html">Workout</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="goals.html">Goals</a></li>
+<li><a href="body.html">Body Stats</a></li>
+<li><a href="plans.html">Plans</a></li>
+<li><a href="meals.html">Meals</a></li>
+<li><a href="shop.html">Shop</a></li>
+<li><a href="cart.html">Cart</a></li>
+</ul>
+
+</nav>
+
+<div class="container">
+
+<h2 class="section-title">Your Fitness Goals</h2>
+
+<div class="goal-card">
+
+<h3>Set Weekly Workout Goal</h3>
+
+<input type="number" id="goalInput" placeholder="Workouts per week">
+
+<button onclick="saveGoal()">Save Goal</button>
+
+</div>
+
+<div class="goal-progress">
+
+<h3>Weekly Progress</h3>
+
+<div class="progress-bar">
+<div id="progressFill"></div>
+</div>
+
+<p id="progressText">0 / 0 workouts</p>
+
+</div>
+
+<div class="streak-box">
+
+<h3>Workout Streak</h3>
+
+<p>🔥 Current Streak: <span id="currentStreak">0</span> days</p>
+
+<p>🏆 Longest Streak: <span id="longestStreak">0</span> days</p>
+
+</div>
+
+<div class="achievement-box">
+
+<h3>Achievements</h3>
+
+<ul id="achievements"></ul>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
